@@ -1,1 +1,0 @@
-Here is the user manual of AMLL Editor. English version is still work in progress.
