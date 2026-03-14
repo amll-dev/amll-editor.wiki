@@ -14,9 +14,11 @@ AMLL Editor 的工程文件格式扩展名为 `.alp`，是新建文件时的默�
 - 自主可控
 - 便于扩展
 
-因此我们设计了 ALP 工程文件。
+因此我们设计了 ALP 工程文件。它符合了上面的全部需求。
 
 ## ALP 格式标准
+
+**如果你只是用户而不是开发者，可以略过这一部分。**
 
 ALP 文件的本质是一个 ZIP 压缩包。将扩展名改为 `.zip` 即可解压。这里仍然以 [`EXAMPLE-OnTheJourney.alp`](./assets/EXAMPLE-OnTheJourney.alp) 为例，解压后内容物如下：
 
